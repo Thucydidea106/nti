@@ -60,7 +60,7 @@ header .menu{margin-left:auto}
 .metier h2{padding-bottom:22px;border-bottom:2px solid;margin-bottom:24px;max-width:9em}
 .metier .bouton{margin-top:16px}
 
-.besoins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,80px);padding-top:0}
+.besoins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,80px)}
 .besoins h2{color:#6b8260}
 .besoins p{color:var(--brun);font-size:20px;max-width:24em}
 .besoins ul{list-style:none;margin:0 0 32px;padding:0;font-size:25px;color:var(--vert)}
@@ -167,3 +167,4 @@ h1{font-size:clamp(38px,5vw,58px)}
 @media(max-width:820px){.presentation .photo{width:200px}}
 .parcours{padding-bottom:0}
 .parcours li{margin-block:10px}
+@media(min-width:701px) and (max-width:880px){header{column-gap:20px}header img{width:140px}.menu{gap:8px 20px;font-size:18px}}
