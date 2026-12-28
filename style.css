@@ -85,7 +85,6 @@ header .menu{margin-left:auto}
 .contact h2{color:#6b8260}
 .contact div{padding-bottom:56px}
 .contact p{margin:20px 0 28px;padding-bottom:24px;border-bottom:2px solid var(--sauge)}
-.visage{width:190px;margin-bottom:12px}
 
 footer{background:var(--sable);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px 48px;padding-block:36px;font-size:18px}
 footer p{margin:0 0 6px}
@@ -96,6 +95,8 @@ footer img{width:170px}
 
 @media(max-width:820px){
   .accueil,.trois,.metier,.besoins,.contact{grid-template-columns:minmax(0,1fr)}
+  .contact>img{order:1;width:min(100%,260px);justify-self:center}
+  .contact div{padding-bottom:0}
   .trois{gap:44px}
   footer{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
